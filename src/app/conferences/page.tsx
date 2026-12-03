@@ -47,7 +47,7 @@ const conferences: Record<ConferenceKey, ConferenceData> = {
     paperTitle:
       "Liouville–Green Analysis of Love Wave Dynamics at Spring–Membrane Interfaces in Generalised Linearly Graded Piezo-Viscoelastic Structures with Flexoelectric and Semiconductor Coupling",
     openingText:
-      "Participating in the 29th International Conference on Composite Structures (ICCS29) at the University of Cagliari, Italy, was an important international milestone in my research journey. By this stage of my doctoral work, my research had evolved toward increasingly complex multiphysics models involving material gradation, imperfect interfaces, viscoelasticity, flexoelectricity, and semiconductor coupling within guided-wave systems.",
+      "Participating in the 29th International Conference on Composite Structures (ICCS29) at the University of Cagliari, Italy, was an important international milestone in my research journey. By this stage of my doctoral work, my research had evolved toward increasingly complex multiphysics models involving material gradation, imperfect interfaces, viscoelasticity, flexoelectricity, and semiconductor coupling within guided wave systems.",
     presentedText:
       "At the conference, I presented my work entitled “Liouville–Green Analysis of Love Wave Dynamics at Spring–Membrane Interfaces in Generalised Linearly Graded Piezo-Viscoelastic Structures with Flexoelectric and Semiconductor Coupling.” The study employed the Liouville–Green approach to analyse Love-wave propagation in a sophisticated smart-material configuration, bringing together several physical mechanisms that had progressively become central to my research.",
     extendedText:
@@ -63,17 +63,17 @@ const conferences: Record<ConferenceKey, ConferenceData> = {
     photos: {
       heroSide: {
         src: "/conference4b.jpeg",
-        caption: "Delivering technical research presentation on Love wave dynamics at ICCS29",
+        caption: "",
         tag: "Technical Presentation",
       },
       midFeature: {
         src: "/conference4a.jpeg",
-        caption: "ICCS29 conference venue banner and welcoming hall in Cagliari, Italy",
+        caption: "",
         tag: "Conference Venue",
       },
       reflectionSide: {
         src: "/conference4c.jpeg",
-        caption: "Historic campus and academic conference environment at University of Cagliari",
+        caption: "",
         tag: "Cagliari, Italy",
       },
     },
@@ -344,7 +344,7 @@ export default function ConferencesPage() {
               Conferences
             </h1>
             <p className="mt-4 max-w-2xl text-sm sm:text-base text-white/80 font-light tracking-wide drop-shadow-md">
-              Four Major Venues • Best Research Paper Award • Global Academic Exchange
+              Best Research Paper Award • Global Academic Exchange
             </p>
             <div className="mt-8 flex items-center gap-2 text-white/70 text-xs uppercase tracking-[0.3em]">
               <span>Scroll down to explore</span>
@@ -369,7 +369,7 @@ export default function ConferencesPage() {
                 </h2>
               </div>
               <p className="max-w-md text-sm leading-relaxed text-neutral-600">
-                A detailed chronicle of paper presentations, invited interactions, and international exchanges across leading institutes including IIT Indore, IIT (ISM) Dhanbad, Ramaiah Institute of Technology Bengaluru, and the University of Cagliari, Italy.
+                A detailed chronicle of paper presentations, and international exchanges across leading institutes including IIT Indore, IIT (ISM) Dhanbad, Ramaiah Institute of Technology Bengaluru, and the University of Cagliari, Italy.
               </p>
             </div>
           </div>
@@ -479,7 +479,7 @@ export default function ConferencesPage() {
                   <div className="relative aspect-[4/3] w-full overflow-hidden bg-neutral-100">
                     <Image
                       src={current.photos.heroSide.src}
-                      alt={current.photos.heroSide.caption}
+                      alt=""
                       fill
                       className="object-cover transition-transform duration-500 group-hover:scale-105"
                       sizes="(max-width: 1024px) 100vw, 42vw"
@@ -493,11 +493,11 @@ export default function ConferencesPage() {
                       Click to expand 🔍
                     </span>
                   </div>
-                  <div className="p-3.5 bg-white border-t border-neutral-100">
+                  {/* <div className="p-3.5 bg-white border-t border-neutral-100">
                     <p className="text-xs text-neutral-600 line-clamp-2">
                       {current.photos.heroSide.caption}
                     </p>
-                  </div>
+                  </div> */}
                 </div>
               </div>
             </section>
@@ -526,7 +526,7 @@ export default function ConferencesPage() {
                       <div className="relative aspect-[4/3] w-full overflow-hidden">
                         <Image
                           src={current.photos.midFeature.src}
-                          alt={current.photos.midFeature.caption}
+                          alt=""
                           fill
                           className="object-cover transition-transform duration-500 group-hover:scale-105"
                           sizes="300px"
@@ -537,11 +537,11 @@ export default function ConferencesPage() {
                           </span>
                         )}
                       </div>
-                      <div className="p-3 bg-neutral-950">
+                      {/* <div className="p-3 bg-neutral-950">
                         <p className="text-[11px] text-neutral-400 line-clamp-2">
                           {current.photos.midFeature.caption}
                         </p>
-                      </div>
+                      </div> */}
                     </div>
                   )}
                 </div>
@@ -572,7 +572,7 @@ export default function ConferencesPage() {
                         <div className="relative aspect-[4/3] w-full overflow-hidden">
                           <Image
                             src={current.photos.midFeature.src}
-                            alt={current.photos.midFeature.caption}
+                            alt=""
                             fill
                             className="object-cover transition-transform duration-500 group-hover:scale-105"
                             sizes="400px"
@@ -581,11 +581,11 @@ export default function ConferencesPage() {
                             {current.photos.midFeature.tag}
                           </span>
                         </div>
-                        <div className="p-3 bg-white border-t border-amber-100">
+                        {/* <div className="p-3 bg-white border-t border-amber-100">
                           <p className="text-xs text-neutral-600 line-clamp-2">
                             {current.photos.midFeature.caption}
                           </p>
-                        </div>
+                        </div> */}
                       </div>
                     </div>
                   </div>
@@ -637,7 +637,7 @@ export default function ConferencesPage() {
                   <div className="relative aspect-[4/3] w-full overflow-hidden bg-neutral-100">
                     <Image
                       src={current.photos.reflectionSide.src}
-                      alt={current.photos.reflectionSide.caption}
+                      alt=""
                       fill
                       className="object-cover transition-transform duration-500 group-hover:scale-105"
                       sizes="(max-width: 1024px) 100vw, 42vw"
@@ -651,11 +651,11 @@ export default function ConferencesPage() {
                       Click to expand 🔍
                     </span>
                   </div>
-                  <div className="p-3.5 bg-white border-t border-neutral-100">
+                  {/* <div className="p-3.5 bg-white border-t border-neutral-100">
                     <p className="text-xs text-neutral-600 line-clamp-2">
                       {current.photos.reflectionSide.caption}
                     </p>
-                  </div>
+                  </div> */}
                 </div>
 
                 <div className="p-4 rounded-xl bg-neutral-50 border border-neutral-200 text-xs text-neutral-600">
@@ -703,11 +703,11 @@ export default function ConferencesPage() {
                           </span>
                         )}
                       </div>
-                      <div className="p-3 bg-white border-t border-neutral-100">
+                      {/* <div className="p-3 bg-white border-t border-neutral-100">
                         <p className="text-xs text-neutral-600 line-clamp-2">
                           {photo.caption}
                         </p>
-                      </div>
+                      </div> */}
                     </div>
                   ))}
                 </div>

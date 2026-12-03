@@ -410,7 +410,7 @@ export default function Home() {
             <Link href="/conferences" className="block group transition-transform hover:-translate-y-1">
               <MiniCard
                 label="Conferences • Click to Explore"
-                title="Four Major Venues →"
+                title="Conferences →"
                 text="Presented at University of Cagliari (Italy), RIT Bangalore, IIT Indore, and IIT (ISM) Dhanbad."
                 accent="dark"
               />
