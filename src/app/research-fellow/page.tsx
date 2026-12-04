@@ -275,7 +275,7 @@ export default function ResearchFellowPage() {
                   Transition to Research Mindset
                 </div>
                 <p className="leading-7 font-normal">
-                  More importantly, the fellowship gave me first-hand experience of approaching an open mathematical problem, studying research literature independently, discussing ideas with an experienced scientist, and developing a problem systematically rather than simply solving prescribed exercises.
+                  More importantly, the fellowship gave me first-hand experience of approaching a mathematical problem, studying research literature independently, discussing ideas with an experienced scientist, and developing a problem systematically.
                 </p>
                 <p className="leading-7 font-normal">
                   The fellowship became an important early milestone in my transition from a student of mathematics to a researcher and contributed significantly to the research mindset that I later carried into my work in continuum mechanics and elastic-wave propagation.
