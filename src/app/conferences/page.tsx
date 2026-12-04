@@ -10,6 +10,7 @@ interface ConferencePhoto {
   src: string;
   caption: string;
   tag?: string;
+  alignmentClassName?: string;
 }
 
 interface ConferenceData {
@@ -113,6 +114,7 @@ const conferences: Record<ConferenceKey, ConferenceData> = {
         src: "/conference2b.jpeg",
         caption: "Detailed slide breakdown of wave modes in coupled composite media",
         tag: "Research Slide",
+        alignmentClassName: "conference-photo--rit-paper",
       },
       reflectionSide: {
         src: "/conference2c.jpeg",
@@ -124,11 +126,13 @@ const conferences: Record<ConferenceKey, ConferenceData> = {
           src: "/conference2d.jpeg",
           caption: "Technical exchange session at Ramaiah Institute of Technology",
           tag: "Exchange",
+          alignmentClassName: "conference-photo--rit-exchange",
         },
         {
           src: "/conference2e.jpeg",
           caption: "Group photo with conference organizers and distinguished delegates",
           tag: "Delegates Gathering",
+          alignmentClassName: "conference-photo--rit-delegates",
         },
       ],
     },
@@ -165,6 +169,7 @@ const conferences: Record<ConferenceKey, ConferenceData> = {
         src: "/conference1b.jpeg",
         caption: "Receiving the Best Research Paper Award from distinguished dignitaries",
         tag: "Award Ceremony",
+        alignmentClassName: "conference-photo--indore-award",
       },
       reflectionSide: {
         src: "/conference1c.jpeg",
@@ -229,6 +234,7 @@ const conferences: Record<ConferenceKey, ConferenceData> = {
           src: "/conference3f.jpeg",
           caption: "Group photograph of researchers and department scholars",
           tag: "Academic Community",
+          alignmentClassName: "conference-photo--dhanbad-group",
         },
       ],
     },
@@ -481,7 +487,7 @@ export default function ConferencesPage() {
                       src={current.photos.heroSide.src}
                       alt=""
                       fill
-                      className="object-cover transition-transform duration-500 group-hover:scale-105"
+                      className={`object-cover transition-transform duration-500 group-hover:scale-105 ${current.photos.heroSide.alignmentClassName ?? ""}`}
                       sizes="(max-width: 1024px) 100vw, 42vw"
                     />
                     {current.photos.heroSide.tag && (
@@ -528,7 +534,7 @@ export default function ConferencesPage() {
                           src={current.photos.midFeature.src}
                           alt=""
                           fill
-                          className="object-cover transition-transform duration-500 group-hover:scale-105"
+                          className={`object-cover transition-transform duration-500 group-hover:scale-105 ${current.photos.midFeature.alignmentClassName ?? ""}`}
                           sizes="300px"
                         />
                         {current.photos.midFeature.tag && (
@@ -574,7 +580,7 @@ export default function ConferencesPage() {
                             src={current.photos.midFeature.src}
                             alt=""
                             fill
-                            className="object-cover transition-transform duration-500 group-hover:scale-105"
+                            className={`object-cover transition-transform duration-500 group-hover:scale-105 ${current.photos.midFeature.alignmentClassName ?? ""}`}
                             sizes="400px"
                           />
                           <span className="absolute top-3 left-3 rounded-full bg-black/60 backdrop-blur-md px-2.5 py-1 text-[10px] font-medium uppercase tracking-wider text-white">
@@ -639,7 +645,7 @@ export default function ConferencesPage() {
                       src={current.photos.reflectionSide.src}
                       alt=""
                       fill
-                      className="object-cover transition-transform duration-500 group-hover:scale-105"
+                      className={`object-cover transition-transform duration-500 group-hover:scale-105 ${current.photos.reflectionSide.alignmentClassName ?? ""}`}
                       sizes="(max-width: 1024px) 100vw, 42vw"
                     />
                     {current.photos.reflectionSide.tag && (
@@ -694,7 +700,7 @@ export default function ConferencesPage() {
                           src={photo.src}
                           alt={photo.caption}
                           fill
-                          className="object-cover transition-transform duration-500 group-hover:scale-105"
+                          className={`object-cover transition-transform duration-500 group-hover:scale-105 ${photo.alignmentClassName ?? ""}`}
                           sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
                         />
                         {photo.tag && (

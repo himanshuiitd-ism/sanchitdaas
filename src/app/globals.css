@@ -48,3 +48,23 @@ body::before {
   background: rgba(255, 255, 255, 0.18);
   color: var(--foreground);
 }
+
+.conference-photo--dhanbad-group {
+  object-position: center 20%;
+}
+
+.conference-photo--indore-award {
+  object-position: center 42%;
+}
+
+.conference-photo--rit-paper {
+  object-position: center 35%;
+}
+
+.conference-photo--rit-exchange {
+  object-position: center 42%;
+}
+
+.conference-photo--rit-delegates {
+  object-position: center 30%;
+}
