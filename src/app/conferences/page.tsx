@@ -664,10 +664,7 @@ export default function ConferencesPage() {
                   </div> */}
                 </div>
 
-                <div className="p-4 rounded-xl bg-neutral-50 border border-neutral-200 text-xs text-neutral-600">
-                  <p className="font-semibold text-neutral-900 mb-1">Interactive Gallery</p>
-                  <p>All conference photographs are presented in high resolution. Click on any image to view in detail.</p>
-                </div>
+                
               </div>
             </section>
 
