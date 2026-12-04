@@ -157,7 +157,7 @@ export default function Home() {
             </p>
           </div>
 
-          <nav className="hidden items-center gap-8 text-sm text-[#b9b3aa] md:flex">
+          <nav className="hidden items-center gap-8 text-sm text-[#b9b3aa] lg:flex">
             <a href="#about" className="transition-colors hover:text-[#ece7df]">
               About
             </a>

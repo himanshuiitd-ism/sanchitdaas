@@ -122,13 +122,19 @@ export default function BeyondResearch() {
           <span className="font-display text-lg tracking-[-0.02em]">Sanchit Das</span>
         </Link>
 
-        <nav className="flex items-center gap-6 text-xs uppercase tracking-[0.25em] text-white/80">
+        <nav className="hidden items-center gap-6 text-xs uppercase tracking-[0.25em] text-white/80 lg:flex">
           <Link href="/" className="transition-colors hover:text-white">
             Home
           </Link>
-          {/* <Link href="/#research" className="transition-colors hover:text-white">
-            Research
-          </Link> */}
+          <Link href="/conferences" className="transition-colors hover:text-white">
+            Conferences
+          </Link>
+          <Link href="/research-fellow" className="transition-colors hover:text-white">
+            Research Fellow
+          </Link>
+          <Link href="/hydrodynamic-stability" className="transition-colors hover:text-white">
+            Hydrodynamic Stability
+          </Link>
           <span className="text-white border-b border-white/60 pb-0.5">
             Beyond Research
           </span>
@@ -256,7 +262,7 @@ export default function BeyondResearch() {
             </div>
 
             {/* Dynamic Content Panel that switches according to selected book */}
-            <article className="rounded-3xl border border-neutral-200 bg-white p-6 sm:p-10 shadow-sm transition-all animate-in fade-in duration-300">
+            <article id="selected-book" className="scroll-mt-24 rounded-3xl border border-neutral-200 bg-white p-6 sm:p-10 shadow-sm transition-all animate-in fade-in duration-300">
               {/* Header badge & title */}
               <div className="border-b border-neutral-100 pb-6 mb-8">
                 <div className="flex flex-wrap items-center gap-3 mb-3">

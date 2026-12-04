@@ -60,7 +60,7 @@ export default function ResearchFellowPage() {
           <span className="font-display text-lg tracking-[-0.02em]">Sanchit Das</span>
         </Link>
 
-        <nav className="flex items-center gap-6 text-xs uppercase tracking-[0.25em] text-white/80">
+        <nav className="hidden items-center gap-6 text-xs uppercase tracking-[0.25em] text-white/80 lg:flex">
           <Link href="/" className="transition-colors hover:text-white">
             Home
           </Link>
@@ -134,7 +134,7 @@ export default function ResearchFellowPage() {
       <main id="fellowship-details" className="relative z-30 bg-white px-6 py-16 sm:px-12 md:py-24 lg:px-20">
         <div className="mx-auto max-w-5xl">
           {/* Header Metadata */}
-          <div className="border-b border-neutral-200 pb-12 mb-14">
+          <div id="fellowship-overview" className="scroll-mt-24 border-b border-neutral-200 pb-12 mb-14">
             <div className="flex flex-wrap items-center gap-3 mb-4">
               <span className="rounded-full bg-neutral-950 px-3.5 py-1 text-[11px] font-semibold uppercase tracking-wider text-white">
                 Fellowship Milestone
@@ -169,7 +169,7 @@ export default function ResearchFellowPage() {
           </div>
 
           {/* Section 1: Side-by-Side Narrative + Photo */}
-          <section className="grid gap-10 lg:grid-cols-12 items-center mb-16">
+          <section id="fellowship-context" className="scroll-mt-24 grid gap-10 lg:grid-cols-12 items-center mb-16">
             <div className="lg:col-span-7 space-y-5 text-neutral-700 leading-relaxed text-sm sm:text-base">
               <div className="inline-block rounded-full bg-neutral-100 px-3 py-1 text-[11px] font-semibold uppercase tracking-wider text-neutral-700 mb-1">
                 Origins & Context
@@ -215,7 +215,7 @@ export default function ResearchFellowPage() {
           </section>
 
           {/* Section 2: In-the-Middle Project Spotlight + Workstation Photo */}
-          <section className="my-14 rounded-3xl bg-neutral-900 text-white p-6 sm:p-10 shadow-xl">
+          <section id="fellowship-project" className="scroll-mt-24 my-14 rounded-3xl bg-neutral-900 text-white p-6 sm:p-10 shadow-xl">
             <div className="grid gap-8 lg:grid-cols-12 items-center">
               <div className="lg:col-span-7 space-y-4">
                 <span className="inline-block rounded-full bg-white/10 px-3 py-1 text-[10px] uppercase tracking-[0.25em] font-semibold text-neutral-300">
@@ -268,7 +268,7 @@ export default function ResearchFellowPage() {
           </section>
 
           {/* Section 3: Side-by-Side Learnings + Campus Photo */}
-          <section className="grid gap-10 lg:grid-cols-12 items-start mb-16">
+          <section id="fellowship-reflections" className="scroll-mt-24 grid gap-10 lg:grid-cols-12 items-start mb-16">
             <div className="lg:col-span-7 space-y-6">
               <div className="space-y-4 text-neutral-700 text-sm sm:text-base leading-relaxed text-justify">
                 <div className="inline-block rounded-full bg-neutral-100 px-3 py-1 text-[11px] font-semibold uppercase tracking-wider text-neutral-700 mb-1">

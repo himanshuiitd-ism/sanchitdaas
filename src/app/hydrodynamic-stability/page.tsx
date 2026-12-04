@@ -14,13 +14,13 @@ const photos: HydroPhoto[] = [
   {
     src: "/hydro1.jpeg",
     caption:
-      "Group photograph with Prof. Sergey A. Suslov (Swinburne University of Technology, Australia), faculty coordinators, and course participants outside IIT (ISM) Dhanbad",
+      "Group photograph with Prof. Sergey A. Suslov (Swinburne University of Technology, Australia), faculty coordinators, and course participants.",
     tag: "IIT (ISM) Dhanbad Delegation",
   },
   {
     src: "/hydro2.jpeg",
     caption:
-      "Department organizing committee and scholars meeting with Prof. Sergey A. Suslov holding the course memento",
+      "Our research group with Prof. Sergey A. Suslov (Swinburne University of Technology, Australia).",
     tag: "Organizing Committee & Seminar",
   },
   {
@@ -63,7 +63,7 @@ export default function HydrodynamicStabilityPage() {
           <span className="font-display text-lg tracking-[-0.02em]">Sanchit Das</span>
         </Link>
 
-        <nav className="flex items-center gap-6 text-xs uppercase tracking-[0.25em] text-white/80">
+        <nav className="hidden items-center gap-6 text-xs uppercase tracking-[0.25em] text-white/80 lg:flex">
           <Link href="/" className="transition-colors hover:text-white">
             Home
           </Link>
@@ -97,7 +97,14 @@ export default function HydrodynamicStabilityPage() {
             alt="GIAN Course on Introduction to Hydrodynamic Stability"
             fill
             priority
-            className="object-cover object-center"
+            className="hidden object-cover object-center md:block"
+            sizes="100vw"
+          />
+          <Image
+            src="/hydro3.jpeg"
+            alt="Receiving the GIAN course completion certificate"
+            fill
+            className="object-cover object-center md:hidden"
             sizes="100vw"
           />
 
@@ -114,16 +121,16 @@ export default function HydrodynamicStabilityPage() {
 
           {/* Centered Bold Title Over the Cover */}
           <div className="absolute inset-0 z-20 flex flex-col items-center justify-center text-center px-4">
-            <div className="inline-flex items-center gap-2 rounded-full bg-white/10 backdrop-blur-md px-4 py-1.5 text-xs uppercase tracking-[0.35em] text-white/90 mb-4 animate-in fade-in slide-in-from-bottom-3 duration-700">
+            <div className="mb-4 inline-flex max-w-full items-center gap-2 rounded-full bg-white/10 px-4 py-1.5 text-center text-[10px] uppercase tracking-[0.18em] text-white/90 backdrop-blur-md sm:text-xs sm:tracking-[0.35em] animate-in fade-in slide-in-from-bottom-3 duration-700">
               <span>GIAN Workshop • IIT (ISM) Dhanbad</span>
             </div>
-            <h1 className="font-display text-5xl sm:text-6xl md:text-7xl lg:text-8xl font-bold tracking-[-0.04em] text-white drop-shadow-[0_15px_40px_rgba(0,0,0,0.85)] max-w-5xl">
+            <h1 className="font-display max-w-5xl text-4xl font-bold tracking-[-0.04em] text-white drop-shadow-[0_15px_40px_rgba(0,0,0,0.85)] sm:text-6xl md:text-7xl lg:text-8xl">
               Introduction to Hydrodynamic Stability
             </h1>
             <p className="mt-4 max-w-2xl text-sm sm:text-base text-white/80 font-light tracking-wide drop-shadow-md">
               Delivered with Prof. Sergey A. Suslov (Swinburne University of Technology, Australia) • September 2025
             </p>
-            <div className="mt-8 flex items-center gap-2 text-white/70 text-xs uppercase tracking-[0.3em]">
+            <div className="mt-8 flex flex-wrap items-center justify-center gap-2 text-center text-[10px] uppercase tracking-[0.16em] text-white/70 sm:text-xs sm:tracking-[0.3em]">
               <span>Scroll to read workshop chronicle</span>
               <span className="animate-bounce">↓</span>
             </div>
@@ -135,7 +142,7 @@ export default function HydrodynamicStabilityPage() {
       <main id="workshop-details" className="relative z-30 bg-white px-6 py-16 sm:px-12 md:py-24 lg:px-20">
         <div className="mx-auto max-w-5xl">
           {/* Header Metadata */}
-          <div className="border-b border-neutral-200 pb-12 mb-14">
+          <div id="course-overview" className="scroll-mt-24 border-b border-neutral-200 pb-12 mb-14">
             <div className="flex flex-wrap items-center gap-3 mb-4">
               <span className="rounded-full bg-neutral-950 px-3.5 py-1 text-[11px] font-semibold uppercase tracking-wider text-white">
                 GIAN Course
@@ -170,7 +177,7 @@ export default function HydrodynamicStabilityPage() {
           </div>
 
           {/* Section 1: Side-by-Side Narrative + Photo */}
-          <section className="grid gap-10 lg:grid-cols-12 items-center mb-16">
+          <section id="course-context" className="scroll-mt-24 grid gap-10 lg:grid-cols-12 items-center mb-16">
             <div className="lg:col-span-7 space-y-5 text-neutral-700 leading-relaxed text-sm sm:text-base">
               <div className="inline-block rounded-full bg-neutral-100 px-3 py-1 text-[11px] font-semibold uppercase tracking-wider text-neutral-700 mb-1">
                 Course Context & Scope
@@ -216,7 +223,7 @@ export default function HydrodynamicStabilityPage() {
           </section>
 
           {/* Section 2: In-the-Middle Dual Role & Course Highlights */}
-          <section className="my-14 rounded-3xl bg-neutral-900 text-white p-6 sm:p-10 shadow-xl">
+          <section id="course-contribution" className="scroll-mt-24 my-14 rounded-3xl bg-neutral-900 p-6 text-white shadow-xl sm:p-10">
             <div className="grid gap-8 lg:grid-cols-12 items-center">
               <div className="lg:col-span-7 space-y-4">
                 <span className="inline-block rounded-full bg-white/10 px-3 py-1 text-[10px] uppercase tracking-[0.25em] font-semibold text-neutral-300">
@@ -272,7 +279,7 @@ export default function HydrodynamicStabilityPage() {
           </section>
 
           {/* Section 3: Side-by-Side Learnings + Group Photo */}
-          <section className="grid gap-10 lg:grid-cols-12 items-start mb-16">
+          <section id="academic-relevance" className="scroll-mt-24 grid gap-10 lg:grid-cols-12 items-start mb-16">
             <div className="lg:col-span-7 space-y-6">
               <div className="space-y-4 text-neutral-700 text-sm sm:text-base leading-relaxed text-justify">
                 <div className="inline-block rounded-full bg-neutral-100 px-3 py-1 text-[11px] font-semibold uppercase tracking-wider text-neutral-700 mb-1">
@@ -352,7 +359,7 @@ export default function HydrodynamicStabilityPage() {
           {/* Page Footer Navigation */}
           <div className="mt-20 pt-8 border-t border-neutral-200 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-neutral-500">
             <p>© 2026 Sanchit Das • Academic Portfolio</p>
-            <div className="flex items-center gap-3">
+            <div className="flex flex-wrap justify-center gap-3">
               <Link
                 href="/"
                 className="inline-flex items-center gap-1.5 rounded-full border border-neutral-300 bg-white px-4 py-2 font-medium text-neutral-900 shadow-sm transition hover:bg-neutral-50"

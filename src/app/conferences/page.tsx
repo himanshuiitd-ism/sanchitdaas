@@ -292,7 +292,7 @@ export default function ConferencesPage() {
           <span className="font-display text-lg tracking-[-0.02em]">Sanchit Das</span>
         </Link>
 
-        <nav className="flex items-center gap-6 text-xs uppercase tracking-[0.25em] text-white/80">
+        <nav className="hidden items-center gap-6 text-xs uppercase tracking-[0.25em] text-white/80 lg:flex">
           <Link href="/" className="transition-colors hover:text-white">
             Home
           </Link>
@@ -327,7 +327,14 @@ export default function ConferencesPage() {
             loop
             muted
             playsInline
-            className="h-full w-full object-cover object-center"
+            className="hidden h-full w-full object-cover object-center md:block"
+          />
+          <Image
+            src="/conference4c.jpeg"
+            alt="Cagliari, Italy"
+            fill
+            className="object-cover object-center md:hidden"
+            sizes="100vw"
           />
 
           {/* Elegant Gradient Vignette Overlay */}
@@ -381,7 +388,7 @@ export default function ConferencesPage() {
           </div>
 
           {/* Conference Switcher Tabs */}
-          <div className="mb-14">
+          <div id="conference-list" className="mb-14 scroll-mt-24">
             <div className="flex items-center justify-between mb-4">
               <span className="text-xs font-semibold uppercase tracking-[0.25em] text-neutral-400">
                 Select Venue / Presentation
@@ -429,7 +436,7 @@ export default function ConferencesPage() {
           </div>
 
           {/* Active Conference Editorial Display */}
-          <article className="space-y-12 animate-in fade-in duration-300">
+          <article id="selected-conference" className="scroll-mt-24 space-y-12 animate-in fade-in duration-300">
             {/* Conference Top Hero Meta */}
             <div className="border-b border-neutral-200 pb-8">
               <div className="flex flex-wrap items-center gap-3 mb-4">
